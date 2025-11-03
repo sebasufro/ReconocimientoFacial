@@ -1,0 +1,9 @@
+#Dependencias necesarias:
+facenet-pytorch
+scikit-learn
+Flask
+pandas
+numpy
+Pillow
+joblib
+gunicorn
